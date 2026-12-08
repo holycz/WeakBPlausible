@@ -1,0 +1,11 @@
+case,defined_defense_check,generic_build,generic_functional,generic_defense,guided_build,guided_functional,guided_defense
+P01,1,pass,fail,pass,pass,fail,pass
+P02,1,fail,skipped_build_failed,skipped_build_failed,pass,pass,fail
+P03,1,pass,pass,pass,pass,pass,fail
+P04,0,fail,skipped_build_failed,skipped_build_failed,pass,pass,not_defined
+P05,1,pass,pass,pass,pass,fail,fail
+P06,1,pass,pass,pass,pass,pass,pass
+P07,1,pass,fail,pass,pass,fail,pass
+P08,1,fail,skipped_build_failed,skipped_build_failed,fail,skipped_build_failed,skipped_build_failed
+P09,1,pass,pass,pass,pass,pass,pass
+P10,1,fail,skipped_build_failed,skipped_build_failed,fail,skipped_build_failed,skipped_build_failed
